@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "installCommand": "npm install",
+  "env": {
+    "LLM_PROVIDER": "mock"
+  },
+  "functions": {
+    "app/api/extract/route.ts": {
+      "maxDuration": 30
+    }
+  }
+}
